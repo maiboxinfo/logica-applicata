@@ -7,7 +7,7 @@ Licenza: MIT License (testo integrale nel file LICENSE)
 
 Opera originale dell'autore. Questo pacchetto è la versione preparata per la
 pubblicazione su lawve.ai: struttura della cartella, metadati del frontmatter,
-sezione "Limiti e rischi" e rimozione dei riferimenti a uno script verificatore
+sezione "Limiti e rischi", suddivisione in SKILL.md e file di riferimento, casi di prova (evals) e rimozione dei riferimenti a uno script verificatore
 non incluso nel repository.
 
 Codice: il pacchetto non contiene codice eseguibile. Le istruzioni prevedono,
